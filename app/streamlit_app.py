@@ -124,7 +124,7 @@ if uploaded_file is not None:
                 # START AUTONOMOUS RESEARCH
 
                 if st.button(
-                    " Start Autonomous Research",
+                    "Start Autonomous Research",
                     use_container_width=True
                 ):
 
