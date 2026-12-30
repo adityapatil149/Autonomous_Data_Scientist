@@ -169,7 +169,26 @@ Stored information includes:
 
 ---
 
-## 🎯 Project Objectives
+## Interactive Streamlit Dashboard
+
+The project includes an interactive web application built using **Streamlit**, allowing users to interact with the Autonomous Data Scientist without writing Python code.
+
+The dashboard acts as the user interface between the uploaded dataset and the LangGraph-powered multi-agent research workflow.
+
+### Dashboard Capabilities
+
+- **Dataset Upload:** Upload CSV datasets directly through the interface.
+- **Task Selection:** Select Automatic, Classification, or Regression task modes.
+- **Experiment Configuration:** Configure the maximum number of autonomous experiments.
+- **Workflow Execution:** Trigger the multi-agent research workflow through the Streamlit interface.
+- **Research Progress:** Display workflow execution events and agent findings.
+- **Model Performance:** Review model comparison results, cross-validation scores, and stability metrics.
+- **Experiment History:** Retrieve previously executed experiments from SQLite.
+- **Research Results:** Access statistical findings, generated hypotheses, data investigation results, and model evaluation outputs.
+
+---
+
+## Project Objectives
 
 The project explores how agentic AI can improve traditional data science workflows through:
 
