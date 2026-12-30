@@ -116,7 +116,7 @@ The system consists of specialized agents coordinated through LangGraph.
 ```
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Category | Technologies |
 |---|---|
