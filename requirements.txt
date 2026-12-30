@@ -1,0 +1,17 @@
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+xgboost
+plotly
+matplotlib
+seaborn
+streamlit
+langgraph
+langchain
+langchain-community
+langchain-openai
+pydantic
+python-dotenv
+shap
